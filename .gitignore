@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Project files can hold device serials and customer material. Keep them out of the repo.
+*.uprj
+.DS_Store
