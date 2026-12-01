@@ -32,7 +32,7 @@ import zipfile
 from dataclasses import dataclass
 from typing import Any
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 MAGIC = b"NovaProject"
 DB_NAME = "2\\Userver.db"
