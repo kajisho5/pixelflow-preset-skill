@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.x"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests
+        run: python -W error::ResourceWarning -m unittest discover -s tests -v
+      - name: Skill format
+        run: |
+          python -m pip install --quiet skills-ref==0.1.1
+          agentskills validate "$GITHUB_WORKSPACE"
+      - name: Versions match
+        run: |
+          code=$(python -c "import re;print(re.search(r'__version__ = \"([^\"]+)\"', open('scripts/pfpreset.py').read()).group(1))")
+          skill=$(python -c "import re;print(re.search(r'version: \"([^\"]+)\"', open('SKILL.md').read()).group(1))")
+          echo "script $code, SKILL.md $skill"
+          test "$code" = "$skill"
+          grep -q "^## $code " CHANGELOG.md

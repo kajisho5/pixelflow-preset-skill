@@ -1,0 +1,34 @@
+{
+  "_note": "Fictional example. Not based on any real event, person or venue.",
+  "event": "Sample Product Launch (fictional) - 48:9 LED wall",
+  "preview_sizes": { "wall": [5760, 1080], "return": [1920, 1080] },
+  "screens": { "wall": "LED Wall", "return": "Screen 2" },
+  "sources": {
+    "PC": "In 1-HDMI",
+    "MOVIE": "In 2-HDMI",
+    "BG": "In 4-HDMI",
+    "CAM_L": "CAM",
+    "CAM_R": "In 10-SDI"
+  },
+  "defaults": { "return": { "layout": "full", "sources": ["PC"] } },
+  "presets": [
+    { "name": "01 Panorama background",
+      "wall": { "layout": "full", "sources": ["BG"] },
+      "return": { "layout": "full", "sources": ["BG"] } },
+    { "name": "02 Opening movie, centre",
+      "wall": { "layout": "wide-bg-center", "sources": ["BG", "MOVIE"] },
+      "return": { "layout": "full", "sources": ["MOVIE"] } },
+    { "name": "03 Slides centre, cameras in wings",
+      "wall": { "layout": "wide-center-cams", "sources": ["CAM_L", "PC", "CAM_R"] } },
+    { "name": "04 Slides centre over background, cameras",
+      "wall": { "layout": "wide-bg-center-cams", "sources": ["BG", "CAM_L", "PC", "CAM_R"] } },
+    { "name": "05 Wings filled, slides centre",
+      "wall": { "layout": "wide-center-wings", "sources": ["BG", "PC", "BG"] } },
+    { "name": "06 Slides only, centre",
+      "wall": { "layout": "wide-center", "sources": ["PC"] } },
+    { "name": "07 Three across",
+      "wall": { "layout": "three-up", "sources": ["CAM_L", "PC", "CAM_R"] } },
+    { "name": "08 Slides + movie, halves",
+      "wall": { "layout": "two-up", "sources": ["PC", "MOVIE"] } }
+  ]
+}

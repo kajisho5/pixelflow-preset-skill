@@ -1,0 +1,16 @@
+{
+  "_note": "Fictional example. Not based on any real event, person or venue.",
+  "event": "Sample Seminar (fictional) - one screen",
+  "preview_sizes": { "screen": [1920, 1080] },
+  "screens": { "screen": "Screen 1" },
+  "sources": { "PC": "In 1-HDMI", "TITLE": "In 4-HDMI", "CAM": "CAM" },
+  "presets": [
+    { "name": "01 Title", "screen": { "layout": "full", "sources": ["TITLE"] } },
+    { "name": "02 Slides", "screen": { "layout": "full", "sources": ["PC"] } },
+    { "name": "03 Slides + speaker", "screen": { "layout": "pip-br", "sources": ["PC", "CAM"] } },
+    { "name": "04 Speaker", "screen": { "layout": "full", "sources": ["CAM"] } },
+    { "name": "05 Slides, exact position",
+      "screen": [ { "source": "PC", "rect": { "box": [5, 5, 70, 70] } },
+                  { "source": "CAM", "rect": [1440, 760, 400, 225] } ] }
+  ]
+}

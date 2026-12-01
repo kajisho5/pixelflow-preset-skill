@@ -1,0 +1,34 @@
+{
+  "_note": "Fictional example. Not based on any real event, person or venue.",
+  "event": "Sample Panel Discussion (fictional) - four cameras",
+  "preview_sizes": { "screen": [1920, 1080], "return": [1920, 1080] },
+  "screens": { "screen": "Screen 1", "return": "Screen 2" },
+  "sources": {
+    "PC": "In 1-HDMI",
+    "TITLE": "In 4-HDMI",
+    "CAM1": "CAM",
+    "CAM2": "In 10-SDI",
+    "CAM3": "In 11-SDI",
+    "CAM4": "In 12-SDI"
+  },
+  "defaults": { "return": { "layout": "full", "sources": ["PC"] } },
+  "presets": [
+    { "name": "01 Title",
+      "screen": { "layout": "full", "sources": ["TITLE"] },
+      "return": "same:screen" },
+    { "name": "02 Panel, all four",
+      "screen": { "layout": "quad", "sources": ["CAM1", "CAM2", "CAM3", "CAM4"] } },
+    { "name": "03 Moderator + guests",
+      "screen": { "layout": "three-up", "sources": ["CAM1", "CAM2", "CAM3"] } },
+    { "name": "04 Two guests",
+      "screen": { "layout": "two-up", "sources": ["CAM2", "CAM3"] } },
+    { "name": "05 Slides + guest",
+      "screen": { "layout": "main-side", "sources": ["PC", "CAM2"] } },
+    { "name": "06 Slides with camera corner",
+      "screen": { "layout": "pip-tr", "sources": ["PC", "CAM1"] } },
+    { "name": "07 Slides kept high",
+      "screen": { "layout": "small-top", "sources": ["PC"] } },
+    { "name": "08 Guest full",
+      "screen": { "layout": "full", "sources": ["CAM4"] } }
+  ]
+}

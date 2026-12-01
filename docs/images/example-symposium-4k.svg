@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1861" width="1600" height="1861">
+<rect width="1600" height="1861" fill="#0F1012"/>
+<text x="120" y="64" font-family="Inter Display" font-weight="600" font-size="30" fill="#F2F0EA">Sample Symposium (fictional) - 4K projector, HD return monitors</text>
+<text x="120" y="98" font-family="Inter" font-size="17" fill="#8A8F98">14 presets in symposium-4k.json · Projector 3840x2160 / Return 1920x1080</text>
+<text x="120" y="152" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">01 Walk-in title</text>
+<text x="120" y="176" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="184" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="184.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="445" y="176" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="444.55555555555554" y="184" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="184.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="855" y="152" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">02 Opening, chair on camera</text>
+<text x="855" y="176" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="184" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="184.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="1005.2" y="230.5" width="135.2" height="76.1" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="346.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="1012.2" y="249.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+<text x="1179" y="176" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="1179.4444444444443" y="184" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="184.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="1329.7" y="230.5" width="135.2" height="76.1" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="346.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="1336.7" y="249.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+<text x="120" y="395" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">03 Lecture slides</text>
+<text x="120" y="419" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="427" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="427.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="446.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="445" y="419" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="444.55555555555554" y="427" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="427.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="446.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="855" y="395" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">04 Lecture slides + speaker</text>
+<text x="855" y="419" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="427" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="427.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="1056.3" y="536.3" width="90.1" height="50.7" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="589.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="1063.3" y="552.3" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam Speaker</text>
+<text x="1179" y="419" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1179.4444444444443" y="427" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="427.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="446.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="120" y="638" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">05 Lecture, speaker beside slides</text>
+<text x="120" y="662" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="670" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="698.2" width="200.3" height="112.7" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="320.4" y="726.3" width="100.1" height="56.3" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="717.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="327.4" y="742.3" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam Speaker</text>
+<text x="445" y="662" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="444.55555555555554" y="670" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="670.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="689.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="855" y="638" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">06 Q&amp;A, two cameras</text>
+<text x="855" y="662" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="670" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="670.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="867.0" y="717.3" width="132.2" height="74.3" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<rect x="1011.2" y="717.3" width="132.2" height="74.3" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="832.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="874.0" y="736.3" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Speaker</text>
+<text x="1018.2" y="736.3" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+<text x="1179" y="662" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="1179.4444444444443" y="670" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="670.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="1191.5" y="717.3" width="132.2" height="74.3" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<rect x="1335.6" y="717.3" width="132.2" height="74.3" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="832.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="1198.5" y="736.3" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Speaker</text>
+<text x="1342.6" y="736.3" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+<text x="120" y="881" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">07 Speaker camera full</text>
+<text x="120" y="905" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="913" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="913.0" width="300.4" height="169.0" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="932.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Speaker</text>
+<text x="445" y="905" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="444.55555555555554" y="913" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="913.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="932.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="855" y="881" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">08 Voting, case and question</text>
+<text x="855" y="905" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="913" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="955.2" width="150.2" height="84.5" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="1005.2" y="955.2" width="150.2" height="84.5" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="974.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="1012.2" y="974.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Voting</text>
+<text x="1179" y="905" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1179.4444444444443" y="913" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="913.0" width="300.4" height="169.0" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="932.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Voting</text>
+<text x="120" y="1124" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">09 Voting results full</text>
+<text x="120" y="1148" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="1156" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="1156.0" width="300.4" height="169.0" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="1175.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Voting</text>
+<text x="445" y="1148" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="444.55555555555554" y="1156" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="1156.0" width="300.4" height="169.0" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="1175.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Voting</text>
+<text x="855" y="1124" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">10 Panel, slides kept high</text>
+<text x="855" y="1148" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="1156" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="892.6" y="1156.0" width="225.3" height="126.8" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="899.6" y="1175.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="1179" y="1148" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1179.4444444444443" y="1156" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="1156.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="1175.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="120" y="1367" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">11 Panel, title kept high</text>
+<text x="120" y="1391" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="1399" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="157.7" y="1399.0" width="225.3" height="126.8" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="164.7" y="1418.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="445" y="1391" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="444.55555555555554" y="1399" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="1399.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="1418.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="855" y="1367" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">12 Panel live camera</text>
+<text x="855" y="1391" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="1399" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="1399.0" width="300.4" height="169.0" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="1418.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Speaker</text>
+<text x="1179" y="1391" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1179.4444444444443" y="1399" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="1399.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="1418.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="120" y="1610" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">13 Break</text>
+<text x="120" y="1634" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="120.11111111111109" y="1642" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="120.1" y="1642.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="127.1" y="1661.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="445" y="1634" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="444.55555555555554" y="1642" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="444.6" y="1642.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="451.6" y="1661.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="855" y="1610" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">14 Closing</text>
+<text x="855" y="1634" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">PROJECTOR</text>
+<rect x="855.0" y="1642" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="855.0" y="1642.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="870.0" y="1688.5" width="135.2" height="76.1" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="862.0" y="1804.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="877.0" y="1707.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+<text x="1179" y="1634" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN  =  PROJECTOR</text>
+<rect x="1179.4444444444443" y="1642" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1179.4" y="1642.0" width="300.4" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="1194.5" y="1688.5" width="135.2" height="76.1" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1186.4" y="1804.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Title</text>
+<text x="1201.5" y="1707.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam Chair</text>
+</svg>

@@ -1,0 +1,39 @@
+name: Release
+
+# When main has a version that is not released yet, tag it and publish a release
+# with the skill folder as a zip.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Release if new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v=$(python -c "import re;print(re.search(r'__version__ = \"([^\"]+)\"', open('scripts/pfpreset.py').read()).group(1))")
+          tag="v$v"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag already released"; exit 0
+          fi
+          name=pixelflow-preset-skill
+          mkdir -p "dist/$name"
+          cp -r SKILL.md LICENSE README.md README.ja.md CHANGELOG.md scripts references examples "dist/$name/"
+          (cd dist && zip -qr "$name-$tag.zip" "$name")
+          awk -v v="$v" '$0 ~ "^## "v" " {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          gh release create "$tag" "dist/$name-$tag.zip" --title "$tag" --notes-file notes.md --target "$GITHUB_SHA"
