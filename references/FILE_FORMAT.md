@@ -65,3 +65,40 @@ screen exists in `t_layer_general` (layer_type 16, scene_type 4).
 `t_logic_screen_outputs` lists each output of a screen with its canvas
 position (`pos_x`, `pos_y`) and the part of the screen it shows
 (`crop_*`). The preset's `mosaic.outputs` mirrors these.
+
+## Mask: trimming a layer's edges (observed)
+
+A layer's `mask` hides part of the layer without moving or resizing the
+picture. PixelFlow saved this for a layer masked by hand in a real project:
+
+```json
+"position": {"x": 906, "y": 223}, "size": {"width": 1225, "height": 689},
+"mask": {"enable": 1, "left": 344, "leftRatio": 28082, "right": 366, "rightRatio": 29878,
+         "top": 0, "topRatio": 0, "buttom": 0, "buttomRatio": 0}
+```
+
+- Pixel values are in the layer's own size; each ratio is pixels / layer size
+  x 100000, rounded (344 / 1225 = 0.28082). The key is spelled `buttom`.
+- `position` and `size` (and the window in `screen_ids`) keep the whole layer;
+  only the mask says what is hidden.
+- In that file the whole layer ran past the right edge of its screen, with the
+  mask keeping the visible part inside. So `pfpreset` lets a masked layer go
+  past the right or bottom edge of its screen, but never past the left or top.
+- Community code for the Pixelhue API uses the same fields and the same ratio
+  rule (mko1989/pixelhue-studio).
+
+`cover` layers are written this way. Whether the picture on the device looks
+right has not been checked yet: load the file and recall the preset.
+
+## Source crop (not checked)
+
+`crop` selects part of the source picture, which is then scaled to the layer:
+`{"enable": 1, "widthRatio", "heightRatio", "xRatio", "yRatio"}`, all in
+parts of 100000 of the source (default 100000, 100000, 0, 0). This matches the
+default values in every exported file and community code for the Pixelhue API
+(which also requires x + width <= 100000), but no project file with a crop
+switched on has been seen yet.
+
+`pfpreset` uses a crop only when a masked layer would have to start left of or
+above its screen (a strip at the left edge, for example). `verify` warns about
+every preset that uses one.

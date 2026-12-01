@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2104" width="1600" height="2104">
-<rect width="1600" height="2104" fill="#0F1012"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2590" width="1600" height="2590">
+<rect width="1600" height="2590" fill="#0F1012"/>
 <text x="187" y="64" font-family="Inter Display" font-weight="600" font-size="30" fill="#F2F0EA">Sample Product Launch (fictional) - 48:9 LED wall</text>
-<text x="187" y="98" font-family="Inter" font-size="17" fill="#8A8F98">8 presets in wide-led-wall.json · Wall 5760x1080 / Return 1920x1080</text>
+<text x="187" y="98" font-family="Inter" font-size="17" fill="#8A8F98">10 presets in wide-led-wall.json · Wall 5760x1080 / Return 1920x1080</text>
 <text x="187" y="152" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">01 Panorama background</text>
 <text x="187" y="176" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">WALL</text>
 <rect x="187.1111111111111" y="184" width="901.3333333333334" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
@@ -96,4 +96,36 @@
 <rect x="1112.4444444444443" y="1885" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
 <rect x="1112.4" y="1885.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
 <text x="1119.4" y="1904.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="187" y="2096" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">09 Slides centre, camera strips</text>
+<text x="187" y="2120" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">WALL</text>
+<rect x="187.1111111111111" y="2128" width="901.3333333333334" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="187.1" y="2128.0" width="901.3" height="169.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<rect x="358.6" y="2128.0" width="95.1" height="169.0" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<rect x="487.6" y="2128.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="821.8" y="2128.0" width="95.1" height="169.0" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="194.1" y="2290.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Bg</text>
+<text x="365.6" y="2144.0" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam L</text>
+<text x="494.6" y="2147.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="828.8" y="2144.0" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam R</text>
+<text x="1112" y="2120" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1112.4444444444443" y="2128" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1112.4" y="2128.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1119.4" y="2147.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="187" y="2339" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">10 Slides + four camera strips</text>
+<text x="187" y="2363" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">WALL</text>
+<rect x="187.1111111111111" y="2371" width="901.3333333333334" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="187.1" y="2371.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="496.0" y="2387.9" width="139.6" height="135.2" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<rect x="644.0" y="2387.9" width="139.6" height="135.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<rect x="792.2" y="2387.9" width="139.6" height="135.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<rect x="940.4" y="2387.9" width="139.6" height="135.2" fill="#C9706B" stroke="#000" stroke-width="1.5"/>
+<text x="194.1" y="2390.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="503.0" y="2406.9" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam L</text>
+<text x="651.0" y="2406.9" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam R</text>
+<text x="799.2" y="2406.9" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam 3</text>
+<text x="947.4" y="2406.9" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam 4</text>
+<text x="1112" y="2363" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RETURN</text>
+<rect x="1112.4444444444443" y="2371" width="300.44444444444446" height="169.0" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1112.4" y="2371.0" width="300.4" height="169.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1119.4" y="2390.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
 </svg>

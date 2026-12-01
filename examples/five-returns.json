@@ -1,0 +1,55 @@
+{
+  "_note": "Fictional example. Not based on any real event, person or venue.",
+  "event": "Sample Keynote (fictional) - projector + five stage returns",
+  "preview_sizes": { "screen": [3840, 2160], "ret1": [1920, 1080], "ret2": [1920, 1080],
+                     "ret3": [1920, 1080], "ret4": [1920, 1080], "ret5": [1920, 1080] },
+  "screens": {
+    "screen": "Screen 1",
+    "ret1": "Return 1",
+    "ret2": "Return 2",
+    "ret3": "Return 3",
+    "ret4": "Return 4",
+    "ret5": "Return 5"
+  },
+  "sources": {
+    "PC": "In 1-HDMI",
+    "NEXT": "In 2-HDMI",
+    "TIMER": "In 3-HDMI",
+    "TITLE": "In 4-HDMI",
+    "PROMPT": "In 5-HDMI",
+    "REMOTE": "In 6-HDMI",
+    "CAM": "CAM",
+    "SIGN": "In 10-SDI"
+  },
+  "_roles": {
+    "ret1": "downstage centre: a copy of what the audience sees",
+    "ret2": "lectern: presenter view (current slide, notes, next slide) from the slide PC",
+    "ret3": "downstage left: countdown timer",
+    "ret4": "downstage right: prompter",
+    "ret5": "moderator: the remote speaker, so the moderator can talk to them"
+  },
+  "defaults": {
+    "ret1": "same:screen",
+    "ret2": { "layout": "full", "sources": ["NEXT"] },
+    "ret3": { "layout": "full", "sources": ["TIMER"] },
+    "ret4": { "layout": "full", "sources": ["PROMPT"] },
+    "ret5": { "layout": "full", "sources": ["REMOTE"] }
+  },
+  "presets": [
+    { "name": "01 Title",
+      "screen": { "layout": "full", "sources": ["TITLE"] } },
+    { "name": "02 Keynote slides",
+      "screen": { "layout": "full", "sources": ["PC"] } },
+    { "name": "03 Slides + speaker strip",
+      "screen": { "layout": "slide-cam-strip-right", "sources": ["PC", "CAM"] } },
+    { "name": "04 Slides + interpreter",
+      "screen": { "layout": "sign-side", "sources": ["PC", "SIGN"] } },
+    { "name": "05 Remote speaker",
+      "screen": { "layout": "full", "sources": ["REMOTE"] } },
+    { "name": "06 Remote speaker + slides",
+      "screen": { "layout": "split-40-60", "sources": ["REMOTE", "PC"] } },
+    { "name": "07 Q&A, stage camera",
+      "screen": { "layout": "full", "sources": ["CAM"] },
+      "ret2": { "layout": "full", "sources": ["PC"] } }
+  ]
+}

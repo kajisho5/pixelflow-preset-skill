@@ -27,11 +27,16 @@ SCREENS = [  # pk, id, type, name, guid, enable, w, h, canvas x, canvas y, outpu
     (3, 0, 4, "AUX Screen 1", "00000000-0000-4000-8000-000000000003", 1, 1920, 1080, 0, 0, (42,)),
     (4, 2, 2, "Screen 3", "00000000-0000-4000-8000-000000000004", 0, 0, 0, 0, 0, ()),
     (5, 3, 2, "LED Wall", "00000000-0000-4000-8000-000000000005", 1, 3840, 1080, 0, 2400, (13, 15)),
+] + [  # five stage return monitors, side by side below the LED wall
+    (6 + i, 4 + i, 2, f"Return {i + 1}", f"00000000-0000-4000-8000-00000000001{i}", 1, 1920, 1080,
+     i * 2000, 3600, (50 + i,)) for i in range(5)
 ]
 INTERFACES = [  # pk, name, type, connector type, capacity
     (9, "OUTPUT 1-1", 4, 4, 1), (11, "OUTPUT 2-3", 4, 4, 1), (13, "OUTPUT 3-5", 4, 4, 1),
     (15, "OUTPUT 4-7", 4, 4, 1), (42, "AUX -1", 8, 4, 1),
     (34, "In 1-HDMI", 2, 6, 2), (36, "In 2-HDMI", 2, 6, 2), (40, "In 4-HDMI", 2, 6, 2), (33, "In 1-DP 1.2", 2, 8, 2),
+    *[(50 + i, f"OUTPUT {5 + i}-{9 + i}", 4, 4, 1) for i in range(5)],
+    (35, "In 3-HDMI", 2, 6, 2), (37, "In 5-HDMI", 2, 6, 2), (38, "In 6-HDMI", 2, 6, 2),
     (17, "CAM", 2, 13, 2), (18, "In 10-SDI", 2, 13, 2), (19, "In 11-SDI", 2, 13, 2), (20, "In 12-SDI", 2, 13, 2),
 ]
 

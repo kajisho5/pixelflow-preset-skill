@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1632" width="1600" height="1632">
-<rect width="1600" height="1632" fill="#0F1012"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2341" width="1600" height="2341">
+<rect width="1600" height="2341" fill="#0F1012"/>
 <text x="52" y="60" font-family="Inter Display" font-weight="600" font-size="30" fill="#F2F0EA">Layouts</text>
 <text x="52" y="92" font-family="Inter" font-size="17" fill="#8A8F98">Worked out from each screen's real size. Numbers show the order of "sources".</text>
 <rect x="52.0" y="120.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
@@ -109,47 +109,159 @@
 <text x="1323.0" y="636.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
 <text x="1284.0" y="773.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">small-center</text>
 <text x="1284.0" y="795.5" font-family="Inter" font-size="12.5" fill="#8A8F98">one source at 75%, centred</text>
-<text x="52" y="882" font-family="Inter Display" font-weight="600" font-size="24" fill="#F2F0EA">Wide screens</text>
-<text x="52" y="910" font-family="Inter" font-size="15" fill="#8A8F98">Only on screens wider than 16:9. Shown at 48:9 (5760x1080).</text>
-<rect x="52.0" y="937.5" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
-<rect x="294.0" y="937.5" width="242.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
-<text x="300.0" y="954.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
-<text x="52.0" y="1097.6" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center</text>
-<text x="52.0" y="1119.6" font-family="Inter" font-size="12.5" fill="#8A8F98">one 16:9 source in the middle, full height</text>
-<rect x="822.0" y="937.5" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
-<rect x="822.0" y="937.5" width="242.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
-<text x="828.0" y="954.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
-<rect x="1064.0" y="937.5" width="242.0" height="136.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
-<text x="1070.0" y="954.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
-<rect x="1306.0" y="937.5" width="242.0" height="136.1" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
-<text x="1312.0" y="954.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
-<text x="822.0" y="1097.6" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center-wings</text>
-<text x="822.0" y="1119.6" font-family="Inter" font-size="12.5" fill="#8A8F98">left wing, 16:9 centre, right wing (wings filled)</text>
-<rect x="52.0" y="1165.6" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
-<rect x="66.5" y="1173.8" width="213.0" height="119.7" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
-<text x="72.5" y="1190.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
-<rect x="294.0" y="1165.6" width="242.0" height="136.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
-<text x="300.0" y="1182.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
-<rect x="550.5" y="1173.8" width="213.0" height="119.7" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
-<text x="556.5" y="1190.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
-<text x="52.0" y="1325.8" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center-cams</text>
-<text x="52.0" y="1347.8" font-family="Inter" font-size="12.5" fill="#8A8F98">16:9 centre with a 16:9 camera in each wing</text>
-<rect x="822.0" y="1165.6" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
-<rect x="822.0" y="1165.6" width="726.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
-<text x="828.0" y="1182.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
-<rect x="1076.1" y="1172.4" width="217.8" height="122.5" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
-<text x="1082.1" y="1189.4" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
-<text x="822.0" y="1325.8" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-bg-center</text>
-<text x="822.0" y="1347.8" font-family="Inter" font-size="12.5" fill="#8A8F98">full-width background with a 16:9 window in the middle</text>
-<rect x="52.0" y="1393.8" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
-<rect x="52.0" y="1393.8" width="726.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
-<text x="58.0" y="1410.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
-<rect x="66.5" y="1401.9" width="213.0" height="119.7" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
-<text x="72.5" y="1418.9" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
-<rect x="306.1" y="1400.6" width="217.8" height="122.5" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
-<text x="312.1" y="1417.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
-<rect x="550.5" y="1401.9" width="213.0" height="119.7" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
-<text x="556.5" y="1418.9" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
-<text x="52.0" y="1553.9" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-bg-center-cams</text>
-<text x="52.0" y="1575.9" font-family="Inter" font-size="12.5" fill="#8A8F98">background, 16:9 centre window and a camera in each wing</text>
+<rect x="52.0" y="841.5" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="52.0" y="860.1" width="198.0" height="111.4" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="58.0" y="877.1" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="250.0" y="860.1" width="66.0" height="111.4" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="256.0" y="877.1" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="52.0" y="1014.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">slide-cam-strip-right</text>
+<text x="52.0" y="1036.0" font-family="Inter" font-size="12.5" fill="#8A8F98">slide at 75% on the left, thin upright c…</text>
+<rect x="360.0" y="841.5" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="360.0" y="860.1" width="66.0" height="111.4" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="366.0" y="877.1" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="426.0" y="860.1" width="198.0" height="111.4" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="432.0" y="877.1" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="360.0" y="1014.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">slide-cam-strip-left</text>
+<text x="360.0" y="1036.0" font-family="Inter" font-size="12.5" fill="#8A8F98">thin upright camera strip on the left, s…</text>
+<rect x="668.0" y="841.5" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="668.0" y="871.2" width="105.6" height="89.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="674.0" y="888.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="773.6" y="871.2" width="158.4" height="89.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="779.6" y="888.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="668.0" y="1014.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">split-40-60</text>
+<text x="668.0" y="1036.0" font-family="Inter" font-size="12.5" fill="#8A8F98">camera trimmed to 40% of the width, slid…</text>
+<rect x="976.0" y="841.5" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="976.0" y="871.2" width="52.8" height="44.6" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="982.0" y="888.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1028.8" y="871.2" width="52.8" height="44.6" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1034.8" y="888.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="976.0" y="915.8" width="52.8" height="44.6" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="982.0" y="932.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<rect x="1028.8" y="915.8" width="52.8" height="44.6" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="1034.8" y="932.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
+<rect x="1081.6" y="871.2" width="158.4" height="89.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1087.6" y="888.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">5</text>
+<text x="976.0" y="1014.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">slide-cams-2x2</text>
+<text x="976.0" y="1036.0" font-family="Inter" font-size="12.5" fill="#8A8F98">four cameras in a 2x2 block on the left …</text>
+<rect x="1284.0" y="841.5" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1284.0" y="865.6" width="177.4" height="99.8" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1290.0" y="882.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1461.4" y="865.6" width="43.3" height="99.8" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1467.4" y="882.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="1504.7" y="865.6" width="43.3" height="99.8" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="1510.7" y="882.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<text x="1284.0" y="1014.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">slide-two-strips</text>
+<text x="1284.0" y="1036.0" font-family="Inter" font-size="12.5" fill="#8A8F98">slide on the left, two thin camera strip…</text>
+<rect x="52.0" y="1082.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="52.0" y="1082.0" width="264.0" height="148.5" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="58.0" y="1099.0" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="104.8" y="1082.0" width="211.2" height="118.8" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="110.8" y="1099.0" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="52.0" y="1254.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">l-bar</text>
+<text x="52.0" y="1276.5" font-family="Inter" font-size="12.5" fill="#8A8F98">background with the main source at 80% i…</text>
+<rect x="360.0" y="1082.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="365.5" y="1093.0" width="82.5" height="107.3" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="371.5" y="1110.0" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="450.8" y="1093.0" width="82.5" height="107.3" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="456.8" y="1110.0" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="536.0" y="1093.0" width="82.5" height="107.3" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="542.0" y="1110.0" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<text x="360.0" y="1254.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">panel-3-strips</text>
+<text x="360.0" y="1276.5" font-family="Inter" font-size="12.5" fill="#8A8F98">three thin upright cameras side by side,…</text>
+<rect x="668.0" y="1082.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="672.1" y="1101.2" width="49.5" height="88.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="678.1" y="1118.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="723.7" y="1101.2" width="49.5" height="88.0" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="729.7" y="1118.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="775.2" y="1101.2" width="49.5" height="88.0" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="781.2" y="1118.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<rect x="826.8" y="1101.2" width="49.5" height="88.0" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="832.8" y="1118.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
+<rect x="878.4" y="1101.2" width="49.5" height="88.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="884.4" y="1118.2" font-family="Inter" font-weight="700" font-size="13" fill="#141414">5</text>
+<text x="668.0" y="1254.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">panel-5-strips</text>
+<text x="668.0" y="1276.5" font-family="Inter" font-size="12.5" fill="#8A8F98">five thin upright cameras side by side</text>
+<rect x="976.0" y="1082.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="976.0" y="1100.6" width="198.0" height="111.4" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="982.0" y="1117.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1174.0" y="1100.6" width="66.0" height="111.4" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1180.0" y="1117.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="976.0" y="1254.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">sign-side</text>
+<text x="976.0" y="1276.5" font-family="Inter" font-size="12.5" fill="#8A8F98">slide at 75% with a sign-language interp…</text>
+<rect x="1284.0" y="1082.0" width="264.0" height="148.5" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1284.0" y="1110.3" width="51.8" height="91.9" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="1290.0" y="1127.3" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1335.8" y="1110.3" width="163.2" height="91.9" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1341.8" y="1127.3" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="1499.0" y="1110.3" width="49.0" height="91.9" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="1505.0" y="1127.3" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<text x="1284.0" y="1254.5" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">slide-cam-strip-sign</text>
+<text x="1284.0" y="1276.5" font-family="Inter" font-size="12.5" fill="#8A8F98">camera strip, slide and sign-language in…</text>
+<text x="52" y="1362" font-family="Inter Display" font-weight="600" font-size="24" fill="#F2F0EA">Wide screens</text>
+<text x="52" y="1390" font-family="Inter" font-size="15" fill="#8A8F98">Only on screens wider than 16:9. Shown at 48:9 (5760x1080).</text>
+<rect x="52.0" y="1418.5" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="294.0" y="1418.5" width="242.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="300.0" y="1435.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<text x="52.0" y="1578.6" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center</text>
+<text x="52.0" y="1600.6" font-family="Inter" font-size="12.5" fill="#8A8F98">one 16:9 source in the middle, full height</text>
+<rect x="822.0" y="1418.5" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="822.0" y="1418.5" width="242.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="828.0" y="1435.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1064.0" y="1418.5" width="242.0" height="136.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1070.0" y="1435.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="1306.0" y="1418.5" width="242.0" height="136.1" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="1312.0" y="1435.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<text x="822.0" y="1578.6" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center-wings</text>
+<text x="822.0" y="1600.6" font-family="Inter" font-size="12.5" fill="#8A8F98">left wing, 16:9 centre, right wing (wings filled)</text>
+<rect x="52.0" y="1646.6" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="66.5" y="1654.8" width="213.0" height="119.7" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="72.5" y="1671.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="294.0" y="1646.6" width="242.0" height="136.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="300.0" y="1663.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="550.5" y="1654.8" width="213.0" height="119.7" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="556.5" y="1671.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<text x="52.0" y="1806.8" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-center-cams</text>
+<text x="52.0" y="1828.8" font-family="Inter" font-size="12.5" fill="#8A8F98">16:9 centre with a 16:9 camera in each wing</text>
+<rect x="822.0" y="1646.6" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="822.0" y="1646.6" width="726.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="828.0" y="1663.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="1076.1" y="1653.4" width="217.8" height="122.5" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="1082.1" y="1670.4" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<text x="822.0" y="1806.8" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-bg-center</text>
+<text x="822.0" y="1828.8" font-family="Inter" font-size="12.5" fill="#8A8F98">full-width background with a 16:9 window in the middle</text>
+<rect x="52.0" y="1874.8" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="52.0" y="1874.8" width="726.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="58.0" y="1891.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="66.5" y="1882.9" width="213.0" height="119.7" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="72.5" y="1899.9" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="306.1" y="1881.6" width="217.8" height="122.5" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="312.1" y="1898.6" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<rect x="550.5" y="1882.9" width="213.0" height="119.7" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="556.5" y="1899.9" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
+<text x="52.0" y="2034.9" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-bg-center-cams</text>
+<text x="52.0" y="2056.9" font-family="Inter" font-size="12.5" fill="#8A8F98">background, 16:9 centre window and a camera in each wing</text>
+<rect x="822.0" y="1874.8" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="822.0" y="1874.8" width="726.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="828.0" y="1891.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="960.1" y="1874.8" width="76.6" height="136.1" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="966.1" y="1891.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="1064.0" y="1874.8" width="242.0" height="136.1" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="1070.0" y="1891.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<rect x="1333.2" y="1874.8" width="76.6" height="136.1" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="1339.2" y="1891.8" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
+<text x="822.0" y="2034.9" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-slide-strips</text>
+<text x="822.0" y="2056.9" font-family="Inter" font-size="12.5" fill="#8A8F98">background, 16:9 slide in the middle, a thin camera strip each side of it (background, camera 1, slide, camera…</text>
+<rect x="52.0" y="2102.9" width="726.0" height="136.1" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="52.0" y="2102.9" width="242.0" height="136.1" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="58.0" y="2119.9" font-family="Inter" font-weight="700" font-size="13" fill="#141414">1</text>
+<rect x="300.8" y="2116.5" width="112.4" height="108.9" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="306.8" y="2133.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">2</text>
+<rect x="420.0" y="2116.5" width="112.4" height="108.9" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="426.0" y="2133.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">3</text>
+<rect x="539.4" y="2116.5" width="112.4" height="108.9" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="545.4" y="2133.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">4</text>
+<rect x="658.8" y="2116.5" width="112.4" height="108.9" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="664.8" y="2133.5" font-family="Inter" font-weight="700" font-size="13" fill="#141414">5</text>
+<text x="52.0" y="2263.0" font-family="DejaVu Sans Mono" font-size="15" fill="#F2F0EA">wide-panel-strips</text>
+<text x="52.0" y="2285.0" font-family="Inter" font-size="12.5" fill="#8A8F98">16:9 slide on the left, four camera strips across the rest (slide, camera 1-4)</text>
 </svg>

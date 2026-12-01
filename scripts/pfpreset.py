@@ -32,7 +32,7 @@ import zipfile
 from dataclasses import dataclass
 from typing import Any
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 
 MAGIC = b"NovaProject"
 DB_NAME = "2\\Userver.db"
@@ -42,6 +42,7 @@ LAYER_NORMAL = 2     # layer type of a normal layer
 LAYER_BACKGROUND = 16
 SOURCE_INPUT = 2     # sourceType of a physical input
 SCENE_PRESET = 4     # scene type used by preset layers
+RATIO = 100000       # mask and crop ratios are stored as parts of 100000 (seen in real files)
 
 
 class PfError(Exception):
@@ -276,10 +277,11 @@ def cmd_inspect(args) -> int:
                 key = scr["name"] if scr else f"screen#{l['screenId']}"
                 ox, oy = (scr["canvas"]["x"], scr["canvas"]["y"]) if scr else (0, 0)
                 g = l["source"]["general"]
-                per.setdefault(key, []).append({
-                    "source": names.get(g["sourceId"], g.get("sourceName")),
-                    "rect": [l["position"]["x"] - ox, l["position"]["y"] - oy,
-                             l["size"]["width"], l["size"]["height"]]})
+                vx, vy, vw, vh = visible_rect(l)
+                item = {"source": names.get(g["sourceId"], g.get("sourceName")), "rect": [vx - ox, vy - oy, vw, vh]}
+                if (l.get("mask") or {}).get("enable") or (l.get("crop") or {}).get("enable"):
+                    item["cover"] = True
+                per.setdefault(key, []).append(item)
             result["presets"].append({"id": p["id"], "name": p["name"], "screens": per})
         json.dump(result, sys.stdout, ensure_ascii=False, indent=2)
         print()
@@ -320,10 +322,22 @@ def _clean_layer(layer: dict) -> dict:
 
 
 # Named layouts. Each slot is a cell (x, y, w, h) as fractions of the screen, plus how
-# the picture sits in it: "fill" takes the whole cell, "fit" keeps 16:9 and centres it.
+# the picture sits in it:
+#   "fill"  takes the whole cell (the picture is stretched to it),
+#   "fit"   keeps 16:9 and centres it inside the cell,
+#   "cover" keeps 16:9, fills the cell and trims what sticks out (left and right for a
+#           narrow cell, top and bottom for a flat one). This is how a camera becomes a
+#           thin upright strip. The trim is written as the layer's mask (see trim_layer()).
 # Cells are worked out from the real screen size, so the same layout works on HD, 4K
-# and wide screens.
+# and wide screens. Sources are listed background first, then left to right, top to bottom.
 PIP_W, PIP_M = 0.30, 0.03          # picture-in-picture width and margin (fractions of the 16:9 area)
+
+
+def _hd(x: float, y: float, w: float, h: float) -> tuple[float, float, float, float]:
+    """A cell given in HD pixels (1920x1080), as fractions of the screen."""
+    return x / 1920, y / 1080, w / 1920, h / 1080
+
+
 LAYOUTS: dict[str, dict] = {
     "full":         {"about": "one source, whole screen",
                      "slots": [("full",)]},
@@ -356,6 +370,38 @@ LAYOUTS: dict[str, dict] = {
                      "slots": [("fit", .125, 0, .75, .75)]},
     "small-center": {"about": "one source at 75%, centred",
                      "slots": [("fit", .125, .125, .75, .75)]},
+    # Slides with thin camera strips ("cover" cells: the camera keeps its shape and is trimmed).
+    "slide-cam-strip-right": {"about": "slide at 75% on the left, thin upright camera strip on the right "
+                                       "(slide, camera)",
+                              "slots": [("fit", 0, .125, .75, .75), ("cover", .75, .125, .25, .75)]},
+    "slide-cam-strip-left":  {"about": "thin upright camera strip on the left, slide at 75% on the right "
+                                       "(camera, slide)",
+                              "slots": [("cover", 0, .125, .25, .75), ("fit", .25, .125, .75, .75)]},
+    "split-40-60":  {"about": "camera trimmed to 40% of the width, slide 60%, tops and bottoms lined up "
+                              "(camera, slide)",
+                     "slots": [("cover", 0, .2, .4, .6), ("fit", .4, .2, .6, .6)]},
+    "slide-cams-2x2": {"about": "four cameras in a 2x2 block on the left (40%), slide 60% on the right "
+                                "(camera 1-4 by rows, slide)",
+                       "slots": [("cover", 0, .2, .2, .3), ("cover", .2, .2, .2, .3),
+                                 ("cover", 0, .5, .2, .3), ("cover", .2, .5, .2, .3), ("fit", .4, .2, .6, .6)]},
+    "slide-two-strips": {"about": "slide on the left, two thin camera strips on the right "
+                                  "(slide, camera 1, camera 2)",
+                         "slots": [("fit", *_hd(0, 175, 1290, 726)), ("cover", *_hd(1290, 175, 315, 726)),
+                                   ("cover", *_hd(1605, 175, 315, 726))]},
+    "l-bar":        {"about": "background with the main source at 80% in the top right corner, background "
+                              "showing left and below (background, main)",
+                     "slots": [("full",), ("fit", .2, 0, .8, .8)]},
+    "panel-3-strips": {"about": "three thin upright cameras side by side, room for names below",
+                       "slots": [("cover", *_hd(40 + 620 * i, 80, 600, 780)) for i in range(3)]},
+    "panel-5-strips": {"about": "five thin upright cameras side by side",
+                       "slots": [("cover", *_hd(30 + 375 * i, 140, 360, 640)) for i in range(5)]},
+    "sign-side":    {"about": "slide at 75% with a sign-language interpreter strip beside it, not over it "
+                              "(slide, interpreter)",
+                     "slots": [("fit", 0, .125, .75, .75), ("cover", .75, .125, .25, .75)]},
+    "slide-cam-strip-sign": {"about": "camera strip, slide and sign-language interpreter strip in a row "
+                                      "(camera, slide, interpreter)",
+                             "slots": [("cover", *_hd(0, 206, 377, 668)), ("fit", *_hd(377, 206, 1187, 668)),
+                                       ("cover", *_hd(1564, 206, 356, 668))]},
     # Wide screens (wider than 16:9: LED walls, blended projectors). "Wings" are the areas
     # left and right of a full-height 16:9 picture in the middle.
     "wide-center":  {"about": "wide screen: one 16:9 source in the middle, full height", "wide": True,
@@ -369,7 +415,15 @@ LAYOUTS: dict[str, dict] = {
     "wide-bg-center-cams": {"about": "wide screen: background, 16:9 centre window and a camera in each wing",
                             "wide": True,
                             "slots": [("full",), ("wing", "l", 0), ("center", .9), ("wing", "r", 0)]},
+    "wide-slide-strips": {"about": "wide screen: background, 16:9 slide in the middle, a thin camera strip "
+                                   "each side of it (background, camera 1, slide, camera 2)", "wide": True,
+                          "slots": [("full",), ("strip", "l"), ("center", 1), ("strip", "r")]},
+    "wide-panel-strips": {"about": "wide screen: 16:9 slide on the left, four camera strips across the rest "
+                                   "(slide, camera 1-4)", "wide": True,
+                          "slots": [("left16",)] + [("panel", i, 4) for i in range(4)]},
 }
+STRIP_GAP = 0.2      # wide-slide-strips: gap between strip and slide, as a fraction of the screen height
+PANEL_MIN = 0.3      # wide-panel-strips: narrowest strip allowed, as a fraction of the screen height
 
 
 def _fit(cx: float, cy: float, cw: float, ch: float) -> tuple[float, float, float, float]:
@@ -381,8 +435,12 @@ def _fit(cx: float, cy: float, cw: float, ch: float) -> tuple[float, float, floa
     return cx, cy + (ch - h) / 2, cw, h
 
 
-def layout_rects(name: str, width: int, height: int) -> list[tuple[int, int, int, int]]:
-    """Pixel rectangles of a named layout on a screen of the given size."""
+def layout_slots(name: str, width: int, height: int) -> list[tuple[tuple[int, int, int, int], bool]]:
+    """Pixel rectangles of a named layout on a screen of the given size, each with its "cover" flag.
+
+    The rectangle is the part of the screen the picture shows in. With cover=True the
+    picture keeps its 16:9 shape and is trimmed to that rectangle.
+    """
     if name not in LAYOUTS:
         raise PfError(f"unknown layout \"{name}\" (have: {', '.join(LAYOUTS)})")
     centre_w = height * 16 / 9                 # a full-height 16:9 picture
@@ -391,6 +449,7 @@ def layout_rects(name: str, width: int, height: int) -> list[tuple[int, int, int
         raise PfError(f"layout \"{name}\" needs a screen wider than 16:9 (this one is {width}x{height})")
     out = []
     for slot in LAYOUTS[name]["slots"]:
+        cover = False
         if slot[0] == "full":
             x, y, w, h = 0, 0, width, height
         elif slot[0] == "center":
@@ -403,8 +462,26 @@ def layout_rects(name: str, width: int, height: int) -> list[tuple[int, int, int
                 x, y, w, h = cx, 0, wing_w, height
             else:        # 16:9 picture inside the wing, with a little room around it
                 x, y, w, h = _fit(cx + wing_w * .06, height * .06, wing_w * .88, height * .88)
+        elif slot[0] == "strip":  # upright 9:16 strip beside the full-height centre picture
+            w, h, gap = height * 9 / 16, height, height * STRIP_GAP
+            if wing_w < w + gap:
+                raise PfError(f"layout \"{name}\" needs a wider screen (this one is {width}x{height})")
+            x = wing_w - gap - w if slot[1] == "l" else width - wing_w + gap
+            y, cover = 0, True
+        elif slot[0] == "left16":
+            x, y, w, h = 0, 0, centre_w, height
+        elif slot[0] == "panel":  # equal strips across the area right of a left 16:9 picture
+            m = height * .05
+            cell = (width - centre_w - m) / slot[2]
+            w, h = cell - m, height * .8
+            if w < height * PANEL_MIN:
+                raise PfError(f"layout \"{name}\" needs a wider screen (this one is {width}x{height})")
+            x, y, cover = centre_w + m + slot[1] * cell, height * .1, True
         elif slot[0] == "fit":
             x, y, w, h = _fit(slot[1] * width, slot[2] * height, slot[3] * width, slot[4] * height)
+        elif slot[0] in ("cover", "fill"):
+            x, y, w, h = slot[1] * width, slot[2] * height, slot[3] * width, slot[4] * height
+            cover = slot[0] == "cover"
         else:  # pip: sized from the largest 16:9 area of the screen, so wide screens stay in bounds
             base = min(width, height * 16 / 9)
             w = PIP_W * base
@@ -413,8 +490,77 @@ def layout_rects(name: str, width: int, height: int) -> list[tuple[int, int, int
             x = width - w - m if "r" in slot[1] else m
             y = height - h - m if "b" in slot[1] else m
         x, y = round(x), round(y)
-        out.append((x, y, min(round(w), width - x), min(round(h), height - y)))
+        out.append(((x, y, min(round(w), width - x), min(round(h), height - y)), cover))
     return out
+
+
+def layout_rects(name: str, width: int, height: int) -> list[tuple[int, int, int, int]]:
+    """Pixel rectangles of a named layout on a screen of the given size (the part each picture shows in)."""
+    return [r for r, _ in layout_slots(name, width, height)]
+
+
+def trim_layer(x: int, y: int, w: int, h: int, scr_x: int, scr_y: int) -> dict:
+    """How to show a 16:9 picture in the rectangle (x, y, w, h) without changing its shape.
+
+    The picture is scaled until it covers the rectangle, centred on it, and the parts that
+    stick out are cut off. Returns the layer's own position and size and how it is cut:
+
+    - "mask": the layer is the whole scaled picture and the mask hides the edges. This is
+      the setting PixelFlow saves when a layer's edges are masked by hand (seen in a real
+      project file). Used whenever the whole picture stays right of and below the screen's
+      top-left corner (scr_x, scr_y); going past the right or bottom edge is allowed, as in
+      that real file.
+    - "crop": the layer is just the rectangle and the source is cropped to its centre. Used
+      when a masked layer would start left of or above the screen. Not yet seen in a real
+      project file; see references/FILE_FORMAT.md.
+    """
+    if w * 9 == h * 16:
+        return {"pos": (x, y), "size": (w, h)}
+    if w * 9 < h * 16:          # narrow: trim left and right
+        lw, lh = round(h * 16 / 9), h
+    else:                       # flat: trim top and bottom
+        lw, lh = w, round(w * 9 / 16)
+    left = (lw - w) // 2
+    top = (lh - h) // 2
+    right, bottom = lw - w - left, lh - h - top
+    lx, ly = x - left, y - top
+    if lx >= scr_x and ly >= scr_y:
+        return {"pos": (lx, ly), "size": (lw, lh),
+                "mask": {"left": left, "right": right, "top": top, "bottom": bottom}}
+    return {"pos": (x, y), "size": (w, h),
+            "crop": {"x": left / lw, "y": top / lh, "w": w / lw, "h": h / lh}}
+
+
+def _ratio(part: float, whole: float) -> int:
+    return round(part / whole * RATIO) if whole else 0
+
+
+def apply_trim(layer: dict, t: dict) -> None:
+    """Write the mask or crop of trim_layer() into a layer record."""
+    w, h = t["size"]
+    if "mask" in t:
+        m = t["mask"]
+        layer["mask"] = {"enable": 1,
+                         "left": m["left"], "leftRatio": _ratio(m["left"], w),
+                         "right": m["right"], "rightRatio": _ratio(m["right"], w),
+                         "top": m["top"], "topRatio": _ratio(m["top"], h),
+                         "buttom": m["bottom"], "buttomRatio": _ratio(m["bottom"], h)}
+    if "crop" in t:
+        c = t["crop"]
+        layer["crop"] = {**layer.get("crop", {}), "enable": 1,
+                         "widthRatio": round(c["w"] * RATIO), "heightRatio": round(c["h"] * RATIO),
+                         "xRatio": round(c["x"] * RATIO), "yRatio": round(c["y"] * RATIO)}
+
+
+def visible_rect(layer: dict) -> tuple[int, int, int, int]:
+    """The part of the canvas a layer shows in, after its mask (canvas coordinates)."""
+    x, y = layer["position"]["x"], layer["position"]["y"]
+    w, h = layer["size"]["width"], layer["size"]["height"]
+    m = layer.get("mask") or {}
+    if m.get("enable"):
+        l, r, t, b = (m.get(k, 0) or 0 for k in ("left", "right", "top", "buttom"))
+        return x + l, y + t, w - l - r, h - t - b
+    return x, y, w, h
 
 
 def _rect(spec, scr: dict, where: str) -> tuple[int, int, int, int]:
@@ -454,16 +600,17 @@ def _scale_pixels(layers: list[dict], src: dict, dst: dict) -> list[dict]:
 
 
 def expand(val, scr: dict, where: str) -> list[dict]:
-    """A screen's layers: a list of {source, rect} or {"layout": name, "sources": [...]}."""
+    """A screen's layers: a list of {source, rect[, cover]} or {"layout": name, "sources": [...]}."""
     if isinstance(val, dict):
         if "layout" not in val or "sources" not in val:
             raise PfError(f"{where}: use {{\"layout\": name, \"sources\": [...]}} or a list of layers")
-        rects = layout_rects(val["layout"], scr["width"], scr["height"])
+        slots = layout_slots(val["layout"], scr["width"], scr["height"])
         srcs = val["sources"]
-        if not isinstance(srcs, list) or len(srcs) != len(rects):
-            raise PfError(f"{where}: layout \"{val['layout']}\" needs {len(rects)} sources, got "
+        if not isinstance(srcs, list) or len(srcs) != len(slots):
+            raise PfError(f"{where}: layout \"{val['layout']}\" needs {len(slots)} sources, got "
                           f"{len(srcs) if isinstance(srcs, list) else 'none'}")
-        return [{"source": s, "rect": list(r)} for s, r in zip(srcs, rects)]
+        return [{"source": s, "rect": list(r), **({"cover": True} if c else {})}
+                for s, (r, c) in zip(srcs, slots)]
     if isinstance(val, list):
         return val
     raise PfError(f"{where}: must be a list of layers or a layout")
@@ -609,7 +756,13 @@ def build_preset_rows(db: Database, spec: dict) -> list[dict]:
                 where = f"preset \"{name}\" {role} layer {i + 1}"
                 src = source(item.get("source", ""), where)
                 x, y, w, h = _rect(item.get("rect", "full"), scr, where)
-                ax, ay = x + scr["canvas"]["x"], y + scr["canvas"]["y"]
+                cover = item.get("cover", False)
+                if not isinstance(cover, bool):
+                    raise PfError(f"{where}: cover must be true or false")
+                ox, oy = scr["canvas"]["x"], scr["canvas"]["y"]
+                trim = trim_layer(x + ox, y + oy, w, h, ox, oy) if cover else {"pos": (x + ox, y + oy),
+                                                                                  "size": (w, h)}
+                (ax, ay), (w, h) = trim["pos"], trim["size"]
                 L = _clean_layer(tpl_layer)
                 L.update(serial=i + 1, ZOrder=i + 1, obj=i, handle=layer_handle(scr["pk"], i), name=f"Layer {i + 1}",
                          screenId=scr["pk"], screenObjID={"id": scr["id"], "type": scr["type"]},
@@ -620,6 +773,7 @@ def build_preset_rows(db: Database, spec: dict) -> list[dict]:
                 L["source"]["primary"] = {"sourceType": SOURCE_INPUT, "sourceId": src["id"]}
                 L["position"] = {"x": ax, "y": ay}
                 L["size"] = {"width": w, "height": h}
+                apply_trim(L, trim)
                 for e in L.get("extend", {}).get("crops", []) + L.get("extend", {}).get("cutouts", []):
                     e["sourceType"], e["sourceId"] = SOURCE_INPUT, src["id"]
                 lp.append(L)
@@ -786,16 +940,44 @@ def check(original: str, written: str, all_presets: bool = False) -> list[tuple[
                               w["window"]["height"]) for w in s.get("layers", []) if w.get("type") == LAYER_NORMAL)
                 ok(rec == win, f"{tag} {scr['name']}: both position records agree")
                 ox, oy = scr["canvas"]["x"], scr["canvas"]["y"]
-                outside = [r for r in rec if r[1] < ox or r[2] < oy or r[1] + r[3] > ox + scr["width"]
-                           or r[2] + r[4] > oy + scr["height"]]
+                vis = [visible_rect(l) for l in layers]
+                outside = [r for r in vis if r[0] < ox or r[1] < oy or r[0] + r[2] > ox + scr["width"]
+                           or r[1] + r[3] > oy + scr["height"]]
                 ok(not outside, f"{tag} {scr['name']}: all layers inside the screen"
                    + (" (some layers are placed outside the screen; check this is intended)" if outside else ""),
                    soft=True)
+            bad_trim = [l["name"] for l in p["layer_param"] if l["type"] == LAYER_NORMAL and not _trim_ok(l)]
+            ok(not bad_trim, f"{tag}: masks and crops are consistent" + (f" ({bad_trim})" if bad_trim else ""))
+            cropped = [l["name"] for l in p["layer_param"]
+                       if l["type"] == LAYER_NORMAL and (l.get("crop") or {}).get("enable")]
+            if cropped:
+                ok(False, f"{tag}: {len(cropped)} layer(s) use a source crop; this setting has not been checked on "
+                          f"a device yet, so look at it in PixelFlow", soft=True)
             orphan = [l["handle"] for l in p["layer_param"] if l["screenId"] not in by_pk]
             ok(not orphan, f"{tag}: every layer belongs to an existing screen")
     finally:
         db.close()
     return res
+
+
+def _trim_ok(l: dict) -> bool:
+    """Mask pixels and ratios agree and leave something visible; crop ratios are in range."""
+    w, h = l["size"]["width"], l["size"]["height"]
+    m = l.get("mask") or {}
+    if m.get("enable"):
+        px = {k: m.get(k, 0) or 0 for k in ("left", "right", "top", "buttom")}
+        if any(v < 0 for v in px.values()) or px["left"] + px["right"] >= w or px["top"] + px["buttom"] >= h:
+            return False
+        for k, whole in (("left", w), ("right", w), ("top", h), ("buttom", h)):
+            if k + "Ratio" in m and abs(m[k + "Ratio"] - _ratio(px[k], whole)) > 1:
+                return False
+    c = l.get("crop") or {}
+    if c.get("enable"):
+        wr, hr, xr, yr = (c.get(k, 0) for k in ("widthRatio", "heightRatio", "xRatio", "yRatio"))
+        if not (0 < wr <= RATIO and 0 < hr <= RATIO and 0 <= xr and 0 <= yr and xr + wr <= RATIO
+                and yr + hr <= RATIO):
+            return False
+    return True
 
 
 def cmd_verify(args) -> int:
@@ -814,10 +996,12 @@ def cmd_layouts(args) -> int:
     for name, d in LAYOUTS.items():
         item = {"about": d["about"], "sources": len(d["slots"])}
         try:
-            item["rects"] = [list(r) for r in layout_rects(name, w, h)]
+            slots = layout_slots(name, w, h)
+            item["rects"] = [list(r) for r, _ in slots]
+            item["cover"] = [c for _, c in slots]
         except PfError:
             item["rects"] = None
-            item["note"] = "needs a screen wider than 16:9"
+            item["note"] = "needs a wider screen"
         out[name] = item
     json.dump({"screen": [w, h], "layouts": out}, sys.stdout, indent=2)
     print()

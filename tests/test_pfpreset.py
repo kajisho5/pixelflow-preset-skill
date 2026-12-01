@@ -314,7 +314,119 @@ class TestLayouts(Base):
         self.assertEqual(code, 0)
         data = json.loads(out)
         self.assertEqual(data["layouts"]["full"]["rects"], [[0, 0, 3840, 2160]])
-        self.assertGreaterEqual(len(data["layouts"]), 20)
+        self.assertGreaterEqual(len(data["layouts"]), 32)
+
+
+class TestCover(Base):
+    """Thin camera strips: the picture keeps 16:9 and is trimmed with the layer mask (or a source crop)."""
+
+    def preset(self, path, name):
+        c = pfpreset.Container.read(path)
+        db = pfpreset.Database(c.zip.read(pfpreset.DB_NAME))
+        try:
+            return next(x for x in pfpreset.presets(db) if x["name"] == name)
+        finally:
+            db.close()
+
+    def apply(self, presets, screens=None):
+        self.write_spec({**SPEC, "screens": screens or {"projector": "Screen 1"}, "presets": presets}, "cov.json")
+        out = self.p("cov.uprj")
+        code, _, err = run("apply", self.src, self.p("cov.json"), "-o", out)
+        self.assertEqual(code, 0, err)
+        return out
+
+    def test_trim_maths(self):
+        # matches what PixelFlow saved for a hand-masked layer: 1225 wide, 344 px off the left = 28082
+        self.assertEqual(pfpreset._ratio(344, 1225), 28082)
+        self.assertEqual(pfpreset._ratio(78, 451), 17295)
+        t = pfpreset.trim_layer(1440, 135, 480, 810, 0, 0)
+        self.assertEqual(t, {"pos": (960, 135), "size": (1440, 810),
+                             "mask": {"left": 480, "right": 480, "top": 0, "bottom": 0}})
+        flat = pfpreset.trim_layer(0, 400, 1920, 400, 0, 0)  # wider than 16:9: trim top and bottom
+        self.assertEqual(flat["size"], (1920, 1080))
+        self.assertEqual(flat["mask"]["top"] + flat["mask"]["bottom"], 680)
+        edge = pfpreset.trim_layer(0, 135, 480, 810, 0, 0)  # would start left of the screen: source crop
+        self.assertEqual(edge["pos"], (0, 135))
+        self.assertEqual(edge["size"], (480, 810))
+        self.assertAlmostEqual(edge["crop"]["x"], 1 / 3)
+        self.assertAlmostEqual(edge["crop"]["w"], 1 / 3)
+        self.assertEqual(pfpreset.trim_layer(0, 0, 1920, 1080, 0, 0), {"pos": (0, 0), "size": (1920, 1080)})
+
+    def test_strip_is_written_as_a_mask(self):
+        out = self.apply([{"name": "strip", "projector": {"layout": "slide-cam-strip-right", "sources": ["PC", "CAM"]}}])
+        p = self.preset(out, "strip")
+        cam = [l for l in p["layer_param"] if l["type"] == pfpreset.LAYER_NORMAL][1]
+        # Screen 1 is 3840x2160: strip 960 wide, 1620 high; the camera is 2880 wide and masked 960 each side
+        self.assertEqual((cam["position"], cam["size"]), ({"x": 1920, "y": 270}, {"width": 2880, "height": 1620}))
+        self.assertEqual(cam["mask"], {"enable": 1, "left": 960, "leftRatio": 33333, "right": 960,
+                                       "rightRatio": 33333, "top": 0, "topRatio": 0, "buttom": 0, "buttomRatio": 0})
+        self.assertEqual(cam["crop"]["enable"], 0)
+        win = next(s for s in p["screen_ids"] if s["name"] == "Screen 1")["layers"]
+        self.assertIn({"serial": 2, "type": 2, "window": {"width": 2880, "height": 1620, "x": 1920, "y": 270},
+                       "enable": 1}, win)  # both records hold the whole layer, as PixelFlow does
+        shown = self.layouts(out)["strip"]["Screen 1"]
+        self.assertEqual(shown[1], {"source": "CAM", "rect": [2880, 270, 960, 1620], "cover": True})
+        code, report, _ = run("verify", self.src, out)
+        self.assertEqual(code, 0, report)
+        self.assertIn("all layers inside the screen", report)
+        self.assertNotIn("WARN", report)
+
+    def test_left_edge_strip_uses_crop_and_warns(self):
+        out = self.apply([{"name": "left", "projector": {"layout": "slide-cam-strip-left", "sources": ["CAM", "PC"]}}])
+        cam = [l for l in self.preset(out, "left")["layer_param"] if l["type"] == pfpreset.LAYER_NORMAL][0]
+        self.assertEqual((cam["position"], cam["size"]), ({"x": 0, "y": 270}, {"width": 960, "height": 1620}))
+        self.assertEqual(cam["crop"], {"enable": 1, "widthRatio": 33333, "heightRatio": 100000,
+                                       "xRatio": 33333, "yRatio": 0})
+        self.assertEqual(cam["mask"]["enable"], 0)
+        code, report, _ = run("verify", self.src, out)
+        self.assertEqual(code, 0, report)
+        self.assertIn("source crop", report)
+
+    def test_cover_in_a_hand_written_layer_and_on_an_offset_screen(self):
+        out = self.apply([{"name": "hand", "return": [{"source": "PC"},
+                                                      {"source": "CAM", "rect": [1440, 0, 480, 1080], "cover": True}]}],
+                         screens={"return": "Screen 2"})
+        cam = [l for l in self.preset(out, "hand")["layer_param"] if l["type"] == pfpreset.LAYER_NORMAL][1]
+        self.assertEqual(cam["position"], {"x": 4000 + 1440 - 720, "y": 900})  # canvas offset of Screen 2
+        self.assertEqual(run("verify", self.src, out)[0], 0)
+        self.write_spec({**SPEC, "presets": [{"name": "bad", "projector": [{"source": "CAM", "cover": "yes"}]}]},
+                        "bad.json")
+        code, _, err = run("apply", self.src, self.p("bad.json"), "-o", self.p("bad.uprj"))
+        self.assertEqual(code, 2)
+        self.assertIn("cover must be true or false", err)
+
+    def test_verify_catches_a_broken_mask(self):
+        out = self.apply([{"name": "strip", "projector": {"layout": "sign-side", "sources": ["PC", "CAM"]}}])
+        c = pfpreset.Container.read(out)
+        db = pfpreset.Database(c.zip.read(pfpreset.DB_NAME))
+        try:
+            p = next(x for x in pfpreset.presets(db) if x["name"] == "strip")
+            lp = p["layer_param"]
+            cam = [l for l in lp if l["type"] == pfpreset.LAYER_NORMAL][1]
+            cam["mask"]["leftRatio"] = 5
+            db.con.execute("update t_preset set layer_param = ? where id = ?", (pfpreset._j(lp), p["id"]))
+            db.con.commit()
+            bad = self.p("bad.uprj")
+            c.write(bad, db.bytes())
+        finally:
+            db.close()
+        code, report, _ = run("verify", self.src, bad)
+        self.assertEqual(code, 1)
+        self.assertIn("FAIL", report)
+        self.assertIn("masks and crops", report)
+
+    def test_wide_strip_layouts_need_room(self):
+        self.assertEqual(pfpreset.layout_rects("wide-slide-strips", 5760, 1080)[1], (1096, 0, 608, 1080))  # ends 216 px (0.2 x height) before the slide
+        self.assertTrue(all(c for _, c in pfpreset.layout_slots("wide-panel-strips", 5760, 1080)[1:]))
+        for name in ("wide-slide-strips", "wide-panel-strips"):
+            with self.assertRaises(pfpreset.PfError):
+                pfpreset.layout_slots(name, 2560, 1080)  # 21:9 is too narrow for these
+
+    def test_layouts_command_shows_cover(self):
+        data = json.loads(run("layouts", "--size", "1920x1080")[1])["layouts"]
+        self.assertEqual(data["slide-cam-strip-right"]["cover"], [False, True])
+        self.assertEqual(data["slide-cam-strip-right"]["rects"], [[0, 135, 1440, 810], [1440, 135, 480, 810]])
+        self.assertEqual(data["panel-5-strips"]["sources"], 5)
 
 
 class TestExamples(Base):

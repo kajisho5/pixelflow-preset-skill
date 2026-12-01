@@ -1,0 +1,42 @@
+{
+  "_note": "Fictional example. Not based on any real event, person or venue.",
+  "event": "Sample Seminar (fictional) - camera strips, panel, interpreter",
+  "preview_sizes": { "screen": [3840, 2160], "return": [1920, 1080] },
+  "screens": { "screen": "Screen 1", "return": "Screen 2" },
+  "sources": {
+    "PC": "In 1-HDMI",
+    "TITLE": "In 4-HDMI",
+    "BG": "In 3-HDMI",
+    "CAM1": "CAM",
+    "CAM2": "In 10-SDI",
+    "CAM3": "In 11-SDI",
+    "CAM4": "In 12-SDI",
+    "CAM5": "In 5-HDMI",
+    "SIGN": "In 6-HDMI"
+  },
+  "defaults": { "return": { "layout": "full", "sources": ["PC"] } },
+  "presets": [
+    { "name": "01 Slides + speaker (lectern right)",
+      "screen": { "layout": "slide-cam-strip-right", "sources": ["PC", "CAM1"] } },
+    { "name": "02 Slides + speaker (lectern left)",
+      "screen": { "layout": "slide-cam-strip-left", "sources": ["CAM1", "PC"] } },
+    { "name": "03 Speaker 40 / slides 60",
+      "screen": { "layout": "split-40-60", "sources": ["CAM1", "PC"] } },
+    { "name": "04 Slides + two speakers",
+      "screen": { "layout": "slide-two-strips", "sources": ["PC", "CAM1", "CAM2"] } },
+    { "name": "05 Slides + four remote guests",
+      "screen": { "layout": "slide-cams-2x2", "sources": ["CAM1", "CAM2", "CAM3", "CAM4", "PC"] } },
+    { "name": "06 Panel of three",
+      "screen": { "layout": "panel-3-strips", "sources": ["CAM1", "CAM2", "CAM3"] },
+      "return": { "layout": "full", "sources": ["TITLE"] } },
+    { "name": "07 Panel of five",
+      "screen": { "layout": "panel-5-strips", "sources": ["CAM1", "CAM2", "CAM3", "CAM4", "CAM5"] },
+      "return": { "layout": "full", "sources": ["TITLE"] } },
+    { "name": "08 Slides + interpreter",
+      "screen": { "layout": "sign-side", "sources": ["PC", "SIGN"] } },
+    { "name": "09 Speaker, slides, interpreter",
+      "screen": { "layout": "slide-cam-strip-sign", "sources": ["CAM1", "PC", "SIGN"] } },
+    { "name": "10 Sponsor L-bar",
+      "screen": { "layout": "l-bar", "sources": ["BG", "PC"] } }
+  ]
+}
