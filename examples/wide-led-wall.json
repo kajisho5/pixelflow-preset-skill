@@ -8,7 +8,9 @@
     "MOVIE": "In 2-HDMI",
     "BG": "In 4-HDMI",
     "CAM_L": "CAM",
-    "CAM_R": "In 10-SDI"
+    "CAM_R": "In 10-SDI",
+    "CAM_3": "In 11-SDI",
+    "CAM_4": "In 12-SDI"
   },
   "defaults": { "return": { "layout": "full", "sources": ["PC"] } },
   "presets": [
@@ -29,6 +31,10 @@
     { "name": "07 Three across",
       "wall": { "layout": "three-up", "sources": ["CAM_L", "PC", "CAM_R"] } },
     { "name": "08 Slides + movie, halves",
-      "wall": { "layout": "two-up", "sources": ["PC", "MOVIE"] } }
+      "wall": { "layout": "two-up", "sources": ["PC", "MOVIE"] } },
+    { "name": "09 Slides centre, camera strips",
+      "wall": { "layout": "wide-slide-strips", "sources": ["BG", "CAM_L", "PC", "CAM_R"] } },
+    { "name": "10 Slides + four camera strips",
+      "wall": { "layout": "wide-panel-strips", "sources": ["PC", "CAM_L", "CAM_R", "CAM_3", "CAM_4"] } }
   ]
 }

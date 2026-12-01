@@ -91,9 +91,13 @@ A scenes file looks like this ([full format](references/SCENES.md)):
 
 ## Layouts
 
-Twenty named layouts, worked out from each screen's real size, so one scenes
-file works on HD, 4K and wide screens. You can also give exact rectangles in
-pixels or percent.
+Thirty-two named layouts, worked out from each screen's real size, so one
+scenes file works on HD, 4K and wide screens. You can also give exact
+rectangles in pixels or percent.
+
+Camera strips keep the camera's 16:9 shape and trim its sides, so a speaker
+next to the slides is not squashed. There are layouts for panels of three and
+five, and for sign-language interpreters beside the slides.
 
 ![All layouts](docs/images/layouts.png)
 
@@ -101,7 +105,23 @@ Wide screens (LED walls, blended projectors) get their own layouts:
 
 ![Presets for a fictional launch on a 48:9 LED wall](docs/images/example-wide-led-wall.png)
 
+Thin camera strips, panels and an interpreter:
+
+![Ten presets for a fictional seminar: camera strips, panels, interpreter and an L-bar](docs/images/example-talk-strips.png)
+
+A projector and five return monitors, each with its own job:
+
+![Seven presets for a fictional keynote with five stage returns](docs/images/example-five-returns.png)
+
 More examples, all fictional, are in [`examples/`](examples).
+
+## Know-how for live events
+
+[references/PATTERNS.md](references/PATTERNS.md) collects what usually works at
+talks, panels, hybrid events and on LED walls, with sources: which side the
+camera window goes, how large an interpreter should be, what each return
+monitor is for, and what to plan in case a remote feed drops. The agent reads
+it to suggest presets your rundown does not spell out.
 
 ## What the checks cover
 
@@ -112,7 +132,8 @@ More examples, all fictional, are in [`examples/`](examples).
 - every new or changed preset points at the project's current screens
 - both stored copies of every layer position agree
 - every layer belongs to an existing screen
-- layers outside their screen are reported as warnings
+- masks and crops are consistent
+- layers outside their screen, and layers that use a source crop, are reported as warnings
 
 ## What has been checked on PixelFlow
 
@@ -121,7 +142,8 @@ V2.0.0): adding and replacing presets on two 1920x1080 screens, a screen
 placed away from the canvas origin, and re-aligning after a re-save.
 
 **Not yet checked on a device:** 4K screens, screens made of several outputs,
-wide-screen layouts, other PixelFlow versions, and real hardware. Please load
+wide-screen layouts, camera strips (layer mask and source crop), other
+PixelFlow versions, and real hardware. Please load
 the result in PixelFlow and look at every preset before a show. Reports are
 welcome in [Issues](https://github.com/kajisho5/pixelflow-preset-skill/issues).
 

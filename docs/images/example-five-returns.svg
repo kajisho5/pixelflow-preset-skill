@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1576" width="1600" height="1576">
+<rect width="1600" height="1576" fill="#0F1012"/>
+<text x="56" y="64" font-family="Inter Display" font-weight="600" font-size="30" fill="#F2F0EA">Sample Keynote (fictional) - projector + five stage returns</text>
+<text x="56" y="98" font-family="Inter" font-size="17" fill="#8A8F98">7 presets in five-returns.json · Screen 3840x2160 / Ret1 1920x1080 / Ret2 1920x1080 / Ret3 1920x1080 / Ret4 1920x1080 / Ret5 1920x1080</text>
+<text x="56" y="152.0" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">01 Title</text>
+<text x="56" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="184.0" width="228.0" height="128.2" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Title</text>
+<text x="308" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="184.0" width="228.0" height="128.2" fill="#5E6670" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Title</text>
+<text x="560" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="184.0" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="184.0" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="184.0" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="176.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="184.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="184.0" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="203.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="354.25" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">02 Keynote slides</text>
+<text x="56" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="386.2" width="228.0" height="128.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="308" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="386.2" width="228.0" height="128.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="560" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="386.2" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="386.2" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="386.2" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="378.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="386.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="386.2" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="405.2" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="556.5" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">03 Slides + speaker strip</text>
+<text x="56" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="604.5" width="171.0" height="96.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="227.0" y="604.5" width="57.0" height="96.2" fill="#C9706B" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="623.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="234.0" y="620.5" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam</text>
+<text x="308" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="604.5" width="171.0" height="96.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="479.0" y="604.5" width="57.0" height="96.2" fill="#C9706B" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="623.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="486.0" y="620.5" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Cam</text>
+<text x="560" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="588.5" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="607.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="588.5" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="607.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="588.5" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="607.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="580.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="588.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="588.5" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="607.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="758.75" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">04 Slides + interpreter</text>
+<text x="56" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="806.8" width="171.0" height="96.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="227.0" y="806.8" width="57.0" height="96.2" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="825.8" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="234.0" y="822.8" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Sign</text>
+<text x="308" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="806.8" width="171.0" height="96.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<rect x="479.0" y="806.8" width="57.0" height="96.2" fill="#6F94C9" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="825.8" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="486.0" y="822.8" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Sign</text>
+<text x="560" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="790.8" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="809.8" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="790.8" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="809.8" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="790.8" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="809.8" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="782.75" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="790.75" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="790.8" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="809.8" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="961.0" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">05 Remote speaker</text>
+<text x="56" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="993.0" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="308" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="993.0" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="560" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="993.0" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="993.0" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="993.0" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="985.0" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="993.0" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="993.0" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="1012.0" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="1163.25" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">06 Remote speaker + slides</text>
+<text x="56" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="1220.9" width="91.2" height="77.0" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<rect x="147.2" y="1220.9" width="136.8" height="77.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="1236.9" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Remote</text>
+<text x="154.2" y="1239.9" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="308" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="1220.9" width="91.2" height="77.0" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<rect x="399.2" y="1220.9" width="136.8" height="77.0" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="1236.9" font-family="Inter" font-weight="600" font-size="11" fill="#F2F0EA">Remote</text>
+<text x="406.2" y="1239.9" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="560" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="1195.2" width="228.0" height="128.2" fill="#7FC8B8" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="1214.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Next</text>
+<text x="812" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="1195.2" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="1214.2" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="1195.2" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="1214.2" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="1187.25" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="1195.25" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="1195.2" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="1214.2" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+<text x="56" y="1365.5" font-family="Inter" font-weight="600" font-size="18" fill="#F2F0EA">07 Q&amp;A, stage camera</text>
+<text x="56" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">SCREEN</text>
+<rect x="56.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="56.0" y="1397.5" width="228.0" height="128.2" fill="#C9706B" stroke="#000" stroke-width="1.5"/>
+<text x="63.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam</text>
+<text x="308" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET1  =  SCREEN</text>
+<rect x="308.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="308.0" y="1397.5" width="228.0" height="128.2" fill="#C9706B" stroke="#000" stroke-width="1.5"/>
+<text x="315.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Cam</text>
+<text x="560" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET2</text>
+<rect x="560.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="560.0" y="1397.5" width="228.0" height="128.2" fill="#FFB21E" stroke="#000" stroke-width="1.5"/>
+<text x="567.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Slides</text>
+<text x="812" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET3</text>
+<rect x="812.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="812.0" y="1397.5" width="228.0" height="128.2" fill="#D9D4C7" stroke="#000" stroke-width="1.5"/>
+<text x="819.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#141414">Timer</text>
+<text x="1064" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET4</text>
+<rect x="1064.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1064.0" y="1397.5" width="228.0" height="128.2" fill="#3E454E" stroke="#000" stroke-width="1.5"/>
+<text x="1071.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Prompt</text>
+<text x="1316" y="1389.5" font-family="Inter" font-size="13" fill="#8A8F98" letter-spacing="1">RET5</text>
+<rect x="1316.0" y="1397.5" width="228.0" height="128.2" fill="#000" stroke="#2A2D32" stroke-width="2"/>
+<rect x="1316.0" y="1397.5" width="228.0" height="128.2" fill="#9A7FD1" stroke="#000" stroke-width="1.5"/>
+<text x="1323.0" y="1416.5" font-family="Inter" font-weight="600" font-size="14" fill="#F2F0EA">Remote</text>
+</svg>

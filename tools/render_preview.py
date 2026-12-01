@@ -14,8 +14,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import pfpreset  # noqa: E402
 
 BG, FG, MUTED, LINE = "#0F1012", "#F2F0EA", "#8A8F98", "#2A2D32"
-PALETTE = ["#FFB21E", "#7FC8B8", "#D9D4C7", "#5E6670", "#3E454E", "#9A7FD1", "#C9706B", "#6F94C9"]
-DARK_TEXT = {"#FFB21E", "#7FC8B8", "#D9D4C7"}
+PALETTE = ["#FFB21E", "#7FC8B8", "#D9D4C7", "#5E6670", "#3E454E", "#9A7FD1", "#C9706B", "#6F94C9", "#B9C46F"]
+DARK_TEXT = {"#FFB21E", "#7FC8B8", "#D9D4C7", "#B9C46F"}
 
 
 def resolve(spec, preset, role):
@@ -63,6 +63,10 @@ def main(src, dst):
         th = 214
     widths = {r: th * sizes[r][0] / sizes[r][1] for r in roles}
     block = sum(widths.values()) + (len(roles) - 1) * gap
+    if block > W - 112:  # many screens: shrink the thumbnails so one preset fits on a row
+        th *= (W - 112 - (len(roles) - 1) * gap) / (block - (len(roles) - 1) * gap)
+        widths = {r: th * sizes[r][0] / sizes[r][1] for r in roles}
+        block = sum(widths.values()) + (len(roles) - 1) * gap
     cols = max(1, int((W - 112 + gutter) // (block + gutter)))
     margin = (W - cols * block - (cols - 1) * gutter) / 2
     rowh = th + 74

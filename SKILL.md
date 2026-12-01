@@ -1,11 +1,11 @@
 ---
 name: pixelflow-preset-skill
-description: Writes presets for PIXELHUE switchers (P10, P20, Q8, P80) into a PixelFlow project file (.uprj) from a show rundown, cue sheet or script, then checks the result. Handles HD, 4K and wide screens, picture-in-picture, split screens and return monitors. Use when the user wants PixelFlow presets built from a rundown, wants presets in a .uprj changed or checked, or mentions PixelFlow, P20 presets, 台本からプリセット, 進行表, 返し, or プリセット作成. Unofficial; not affiliated with Pixelhue Technology Ltd.
+description: Writes presets for PIXELHUE switchers (P10, P20, Q8, P80) into a PixelFlow project file (.uprj) from a show rundown, cue sheet or script, then checks the result. Handles HD, 4K and wide screens, picture-in-picture, split screens, thin camera strips, panels, sign-language interpreters and several return monitors. Use when the user wants PixelFlow presets built from a rundown, wants presets in a .uprj changed or checked, or mentions PixelFlow, P20 presets, 台本からプリセット, 進行表, 返し, or プリセット作成. Unofficial; not affiliated with Pixelhue Technology Ltd.
 license: MIT
 compatibility: Requires Python 3.11 or newer (standard library only). Checked with PixelFlow project database 1.0.22.
 metadata:
   author: kajisho5
-  version: "0.1.1"
+  version: "0.2.0"
 ---
 
 # PixelFlow preset skill
@@ -35,6 +35,11 @@ not guess silently.
 2. **Pick layouts.**
    `python3 scripts/pfpreset.py layouts --size 3840x2160` (use each screen's
    size). Layouts are listed in [references/SCENES.md](references/SCENES.md).
+   For what usually works at talks, panels, hybrid events and LED walls, and
+   how to give several return monitors a job each, read
+   [references/PATTERNS.md](references/PATTERNS.md). Suggest presets the
+   rundown is likely to need (a backup for a dropped remote feed, for
+   example), but leave the decision to the user.
 3. **Write `scenes.json`** from the rundown, following
    [references/SCENES.md](references/SCENES.md). One preset per scene the
    rundown needs. Use the user's house rules (for example "the return
@@ -48,7 +53,8 @@ not guess silently.
 6. **Check it.**
    `python3 scripts/pfpreset.py verify project.uprj project-presets.uprj`
    Every FAIL must be fixed before you hand the file over. WARN lines are
-   layers outside the screen; tell the user and let them decide.
+   layers outside the screen or layers using a source crop; tell the user and
+   let them decide.
 7. **Hand over** the new file. Ask the user to load it in PixelFlow and recall
    each preset. Say which parts were not checked on a device (see below).
 
@@ -65,6 +71,10 @@ editing it again, then `verify`.
   screen's size, so the same scene works on HD, 4K and wide screens.
 - `"same:projector"` copies another screen's layers. Layouts are worked out
   again for the target screen; pixel rectangles are scaled to it.
+- `"cover": true` keeps a picture's 16:9 shape and cuts off what does not
+  fit; without it the picture is stretched to the rectangle.
+- Put the camera window on the same side as the lectern, as the audience sees
+  it (`-left` / `-right` layouts).
 - Main screens only. AUX screens are refused.
 - Do not edit the `.uprj` or its database by hand. The script keeps two copies
   of every position in step and fixes the checksum.
@@ -76,7 +86,7 @@ adding and replacing presets on two 1920x1080 screens, layers on a screen
 placed away from the canvas origin, and `resync` after a re-save.
 
 Not yet checked on a device: 4K screens, screens made of several outputs
-(LED walls, blends), wide-screen layouts, other PixelFlow versions, and real
-hardware. Tell the user when their project uses any of these.
+(LED walls, blends), wide-screen layouts, camera strips (layer mask and source
+crop), other PixelFlow versions, and real hardware. Tell the user when their project uses any of these.
 
 File format notes: [references/FILE_FORMAT.md](references/FILE_FORMAT.md).
