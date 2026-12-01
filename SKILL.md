@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires Python 3.11 or newer (standard library only). Checked with PixelFlow project database 1.0.22.
 metadata:
   author: kajisho5
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # PixelFlow preset skill

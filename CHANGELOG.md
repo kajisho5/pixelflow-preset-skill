@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - 2026-12-01
+
+- Release zip: images used by the README and references are included, Python cache files are left out.
+
 ## 0.1.0 - 2026-12-01
 
 First release.
